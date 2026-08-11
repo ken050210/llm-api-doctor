@@ -1,0 +1,41 @@
+{
+  "name": "llm-api-doctor",
+  "version": "0.1.0",
+  "description": "Zero-dependency conformance checks for OpenAI-compatible Chat Completions endpoints.",
+  "type": "module",
+  "bin": {
+    "llm-api-doctor": "./bin/llm-api-doctor.mjs"
+  },
+  "exports": "./src/doctor.mjs",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --check src/doctor.mjs && node --check bin/llm-api-doctor.mjs",
+    "test": "node --test",
+    "verify": "npm run check && npm test"
+  },
+  "keywords": [
+    "openai",
+    "llm",
+    "api",
+    "sse",
+    "compatibility",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ken050210/llm-api-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ken050210/llm-api-doctor/issues"
+  },
+  "homepage": "https://github.com/ken050210/llm-api-doctor#readme",
+  "license": "MIT"
+}
